@@ -76,6 +76,7 @@ app.add_middleware(
         "http://localhost:3000",
         "http://127.0.0.1:3000",
         "https://ai-powered-tomato-leaf-disease-dete.vercel.app",
+        "https://tomato-leaf-disease-detection-navy.vercel.app",
     ],
     allow_credentials=False,
     allow_methods=["GET", "POST"],
